@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-5408333313650949880
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Teleport_PulseObject
+  m_Shader: {fileID: -6465566751694194690, guid: eec3c3f02cfc6e0428c90e5dc2c154d2, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlbedoTransparency:
+        m_Texture: {fileID: 2800000, guid: 3fa94716226ebfe4bb5b128ec7c899d0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Ambient_Occlusion:
+        m_Texture: {fileID: 2800000, guid: 362bd8a5a2b04a04daea305ca74f5213, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Border:
+        m_Texture: {fileID: 2800000, guid: dfaafc891ed812443bfebf704889aeb8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main_1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main_2:
+        m_Texture: {fileID: 2800000, guid: 0f7e7645b41b8ae47922678cf190498d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main_Area:
+        m_Texture: {fileID: 2800000, guid: 1d5dc5aa30002564a976a846ced0150f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main_First:
+        m_Texture: {fileID: 2800000, guid: 0f7e7645b41b8ae47922678cf190498d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_Main_Second:
+        m_Texture: {fileID: 2800000, guid: ba74eaee7edb9634eadb9b46c24a6ded, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicSmoothness:
+        m_Texture: {fileID: 2800000, guid: 5b353c6e7934852479c0588f121594ba, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_Map:
+        m_Texture: {fileID: 2800000, guid: 9602b38d03349ff4f89dc81a25ae23cf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_015258193c394c8a988d1ddbbae5909e_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: ba74eaee7edb9634eadb9b46c24a6ded, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_031513df345f4633b7e01a73b0806870_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: dfaafc891ed812443bfebf704889aeb8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_774792a6d2764fb69d20ef90a7d41090_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 1d5dc5aa30002564a976a846ced0150f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_bb7a544734454755b3b8e59e56391828_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 0f7e7645b41b8ae47922678cf190498d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Ambient_Occlusion_Power: 1
+    - _Const_Border_Brightness: 0
+    - _Const_Main_1_Brightness: 0
+    - _Const_Main_2_Brightness: 0
+    - _Emission_Main_1_Brightness: 1
+    - _Emission_Main_2_Brightness: 1
+    - _Fading_Flickering_Border: 1
+    - _Fading_Flickering_Main_1: 1
+    - _Fading_Flickering_Main_2: 1
+    - _PulseTime_Border: -0.75
+    - _PulseTime_Main: 0.8
+    - _PulseTime_Main_1: -0.75
+    - _PulseTime_Main_2: 0.75
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Smoothness: 0.8
+    - _TimeAdd_Border: 0.16
+    - _TimeAdd_Main_1: 0
+    - _TimeAdd_Main_2: 0
+    - _TimeMult_Border: 1
+    - _TimeMult_Main_1: 0.5
+    - _TimeMult_Main_2: 1
+    m_Colors:
+    - _Emission_Border: {r: 0, g: 0.55518526, b: 3.9999995, a: 0}
+    - _Emission_Main_1: {r: 0, g: 0.92776483, b: 2, a: 0}
+    - _Emission_Main_2: {r: 0, g: 0.9472237, b: 2.9960787, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

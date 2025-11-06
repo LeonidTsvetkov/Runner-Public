@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722007de3efdcdf43b4da393a74b7297, type: 3}
+  m_Name: StageData_01
+  m_EditorClassIdentifier: 
+  _scenes:
+    _sceneFields:
+    - _sceneOB: {fileID: 102900000, guid: 2b753698b2cbed24b9c11c3daf8731fe, type: 3}
+      _name: Tutorial1
+      _path: Assets/Scenes/Tutorial1.unity
+      _buildIndex: 4
+    - _sceneOB: {fileID: 102900000, guid: 3ac2f470e3034304bad7ddf02799d172, type: 3}
+      _name: Tutorial2
+      _path: Assets/Scenes/Tutorial2.unity
+      _buildIndex: 5
+    - _sceneOB: {fileID: 102900000, guid: 99c9720ab356a0642a771bea13969a05, type: 3}
+      _name: PlayTestScene
+      _path: 
+      _buildIndex: -1
